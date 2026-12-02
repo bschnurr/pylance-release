@@ -1,0 +1,32 @@
+{
+  "smoke": [
+    "codeaction.py-002",
+    "codeaction.py-005",
+    "codeaction.py-009",
+    "codeaction.py-014",
+    "completion.py-001",
+    "completion.py-002",
+    "completion.py-004",
+    "completion.py-008",
+    "completion.py-009",
+    "completion.py-011",
+    "diagnostics.py-002",
+    "diagnostics.py-003",
+    "diagnostics.py-005",
+    "documentHighlight.py-002",
+    "findallreferences.py-001",
+    "gotodef.py-001",
+    "goToImpl.py-004",
+    "hover.py-001",
+    "hover.py-007",
+    "signatureHelp.py-001"
+  ],
+  "interactive": [
+    "interactive_window.py-001",
+    "interactive_window.py-002",
+    "interactive_window.py-003",
+    "interactive_window.py-004",
+    "interactive_window.py-005",
+    "interactive_window.py-006"
+  ]
+}

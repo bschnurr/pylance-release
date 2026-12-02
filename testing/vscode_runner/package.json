@@ -1,0 +1,37 @@
+{
+    "name": "pyrx-scenario-runner",
+    "displayName": "Pyrx Scenario Runner",
+    "description": "Runs Pylance testing/single scenarios through VS Code provider APIs.",
+    "version": "0.2.7",
+    "publisher": "pyrx-local",
+    "engines": {
+        "vscode": "^1.90.0"
+    },
+    "categories": [
+        "Testing"
+    ],
+    "activationEvents": [
+        "onCommand:pyrxScenarioRunner.runAll",
+        "onStartupFinished"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "pyrxScenarioRunner.runAll",
+                "title": "Pyrx: Run Pylance Scenarios"
+            }
+        ],
+        "configuration": {
+            "title": "Pyrx Scenario Runner",
+            "properties": {
+                "pyrxScenarioRunner.timeoutMs": {
+                    "type": "number",
+                    "default": 15000,
+                    "minimum": 1000,
+                    "description": "Maximum time allowed for each provider request."
+                }
+            }
+        }
+    }
+}

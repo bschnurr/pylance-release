@@ -348,3 +348,5 @@ MigrationBackup/
 
 # Ionide (cross platform F# VS Code tools) working folder
 .ionide/
+.pylance-pw/bridge-85607ac0aa25.json
+.pylance-pw/bridge-d8667de14551.json

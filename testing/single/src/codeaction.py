@@ -12,6 +12,9 @@
 # EXPECT: menu contains `Add "import os"`
 # VERIFY: no execution for this scenario; menu visibility is the pass condition
 # RECOVER: none
+from single.src.lib import userModule
+
+
 os
 
 # SCENARIO: offer missing stdlib import for Path
